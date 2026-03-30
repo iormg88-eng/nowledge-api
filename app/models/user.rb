@@ -6,4 +6,5 @@ class User < ApplicationRecord
 
   validates :supabase_uid, presence: true, uniqueness: true
   validates :name, presence: true
+  validates :bio, length: { maximum: 160 }, allow_blank: true
 end

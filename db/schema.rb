@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_03_30_000008) do
+ActiveRecord::Schema[8.1].define(version: 2026_03_31_000009) do
   create_schema "extensions"
 
   # These are extensions that must be enabled in order to support this database
@@ -69,12 +69,20 @@ ActiveRecord::Schema[8.1].define(version: 2026_03_30_000008) do
   end
 
   create_table "public.users", id: :uuid, default: -> { "gen_random_uuid()" }, force: :cascade do |t|
+    t.string "avatar_url"
+    t.string "bio"
     t.datetime "created_at", null: false
+    t.string "instagram_url"
     t.string "name", null: false
+    t.string "note_url"
     t.string "organization"
+    t.string "prefecture"
     t.string "supabase_uid", null: false
     t.uuid "tenant_id"
+    t.string "tiktok_url"
     t.datetime "updated_at", null: false
+    t.string "x_url"
+    t.string "youtube_url"
     t.index ["supabase_uid"], name: "index_users_on_supabase_uid", unique: true
     t.index ["tenant_id"], name: "index_users_on_tenant_id"
   end
