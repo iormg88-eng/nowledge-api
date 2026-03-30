@@ -1,0 +1,21 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  host: aws-1-ap-northeast-1.pooler.supabase.com
+  port: 5432
+  database: postgres
+  username: postgres.bkrypagmauwoamirsezw
+  password: <%= ENV["DATABASE_PASSWORD"] %>
+  max_connections: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  prepared_statements: false
+
+development:
+  <<: *default
+
+test:
+  <<: *default
+  database: postgres
+  schema_search_path: test
+
+production:
+  <<: *default

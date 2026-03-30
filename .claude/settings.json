@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rails generate:*)",
+      "Bash(ruby --version)",
+      "Bash(bundle install:*)",
+      "Bash(bundle exec:*)",
+      "Bash(grep -v \"^$\")",
+      "Read(//Users/murakiiori/Documents/**)",
+      "Bash(npx create-next-app@latest nowledge-web --typescript --tailwind --app --no-src-dir --no-eslint --import-alias \"@/*\")",
+      "Bash(npx create-next-app@latest nowledge-web --typescript --tailwind --app --no-src-dir --no-eslint --import-alias \"@/*\" --no-turbopack)",
+      "Bash(npx create-next-app@latest nowledge-web --typescript --tailwind --app --no-src-dir --no-eslint --import-alias \"@/*\" --no-turbopack --yes)",
+      "Bash(npm install:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "additionalDirectories": [
+      "/Users/murakiiori/Documents/nowledge-web",
+      "/Users/murakiiori/Documents/nowledge-web/app/posts",
+      "/Users/murakiiori/Documents/nowledge-web/app/posts/[id]"
+    ]
+  }
+}
