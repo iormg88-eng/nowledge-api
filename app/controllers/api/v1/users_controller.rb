@@ -47,7 +47,8 @@ module Api
           instagram_url: current_user.instagram_url,
           note_url: current_user.note_url,
           youtube_url: current_user.youtube_url,
-          tiktok_url: current_user.tiktok_url
+          tiktok_url: current_user.tiktok_url,
+          role: current_user.role
         }
       end
 
